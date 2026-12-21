@@ -1,0 +1,30 @@
+# UTF-8
+# PyInstaller 版本资源信息: 写入 exe 属性「详细信息」
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),
+    prodvers=(1, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo(
+      [
+      StringTable(
+        u'080404B0',
+        [StringStruct(u'CompanyName', u'醉清风影视制作'),
+         StringStruct(u'FileDescription', u'AeroFrame 航帧 — 航拍视频抽帧与调色工具'),
+         StringStruct(u'FileVersion', u'1.0.0.0'),
+         StringStruct(u'InternalName', u'AeroFrame'),
+         StringStruct(u'LegalCopyright', u'© 2026 醉清风影视制作 · MIT License'),
+         StringStruct(u'OriginalFilename', u'AeroFrame 航帧.exe'),
+         StringStruct(u'ProductName', u'AeroFrame 航帧'),
+         StringStruct(u'ProductVersion', u'1.0.0.0')])
+      ]),
+    VarFileInfo([VarStruct(u'Translation', [2052, 1200])])
+  ]
+)

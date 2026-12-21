@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyInstaller build artifacts (hundreds of MB)
+build/
+dist/
+*.pkg
+*.pyz
+base_library.zip
+
+# Offline wheel cache (~286 MB)
+wheels/
+
+# 备份目录(历次改动前快照, 不入库)
+_backup_before_*/
+
+# 目录版 PyInstaller 工作目录 / 安装包产物
+build_dir/
+installer_output/
+
+# 源码打包 zip
+*.zip
+
+# Test fixtures and generated outputs
+# (keep small sample_drone.mov / .srt used by the regression tests)
+tests/bench_*.mov
+tests/hw_*.mov
+tests/*.png
+tests/*.jpg
+tests/*.kml
+tests/*.gpx
+tests/中文 输出 目录/
+tests/_tmp_track/
+tests/_preview_*.png
+tests/v*_out/
+tests/**/*.log
+tests/**/gui_out/
+tests/**/*_out/
+# 样例素材(视频/字幕)不入库
+tests/**/*.mov
+tests/**/*.srt
+
+# WorkBuddy / editor / OS
+*.miora
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
