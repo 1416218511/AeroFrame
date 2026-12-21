@@ -1,6 +1,6 @@
 # AeroFrame 航帧
 
-**简体中文** | [한국어](README.ko.md) | [日本語](README.ja.md) | [Español](README.es.md) | [Português](README.pt.md) | [العربية](README.ar.md)
+**简体中文**
 
 一款面向航拍场景的 Windows 桌面工具：从 DJI 无人机视频中抽帧导出高分辨率照片，把遥测数据写入 EXIF，导出飞行轨迹，并内置一套画面调色面板。
 
